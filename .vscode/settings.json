@@ -1,0 +1,10 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 1,
+  "editor.insertSpaces": false,
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact"
+  ],
+  "prettier.requireConfig": true
+}
